@@ -1,0 +1,110 @@
+/* --- Configuración general --- */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #00111a, #003333);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+}
+
+.titulo {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  font-size: 1.8em;
+  color: #ffd700;
+  text-shadow: 2px 2px 4px #000;
+}
+
+/* --- Noche (estrellas) --- */
+.night {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  pointer-events: none;
+}
+
+.night::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #fff;
+  top: 10%;
+  left: 20%;
+  box-shadow: 50px 100px #fff, 150px 200px #fff, 300px 50px #fff,
+              500px 300px #fff, 700px 100px #fff, 900px 200px #fff;
+}
+
+/* --- Flores --- */
+.flowers {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.flower {
+  position: relative;
+  width: 120px;
+  height: 200px;
+}
+
+/* Pétalos */
+.flower__leafs {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.flower__leaf {
+  width: 60px;
+  height: 60px;
+  background: yellow;
+  border-radius: 50% 50% 0 0;
+  position: absolute;
+  transform-origin: bottom center;
+}
+
+.flower__leaf--1 { transform: rotate(0deg) translateY(-30px); }
+.flower__leaf--2 { transform: rotate(90deg) translateY(-30px); }
+.flower__leaf--3 { transform: rotate(180deg) translateY(-30px); }
+.flower__leaf--4 { transform: rotate(270deg) translateY(-30px); }
+
+.flower__white-circle {
+  width: 40px;
+  height: 40px;
+  background: orange;
+  border-radius: 50%;
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+
+/* Tallos */
+.flower__line {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 8px;
+  height: 100px;
+  background: green;
+  transform: translateX(-50%);
+  border-radius: 4px;
+}
+
+/* Césped */
+.grass {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: green;
+}
